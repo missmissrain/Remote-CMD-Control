@@ -1,3 +1,7 @@
+> **归档说明（2026-11-29）**：本仓库是早期远程控制工具（frp 隧道 + RustDesk + SSH）。
+> 远程控制与设备调度能力已并入 SynLove 工程（`SynLove-Terminal-PC` / `SynLove-Backend-Service`），
+> 本仓库仅作历史参考，不再维护。
+
 # 远程 CMD 控制（Remote-CMD-Control）
 
 发行版本：**v3.0**（2026-11-26），配套 SynLove-Personal-Agent v3.0。
